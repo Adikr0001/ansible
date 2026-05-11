@@ -4,7 +4,7 @@ stages {
 stage('Clone Repository') {
 steps {
 git branch: 'main',
-url: 'https://github.com/YOUR_USERNAME/maven-webapp.git'
+url: 'https://github.com/Adikr0001/ansible.git'
 }
 }
 stage('Check Maven Version') {
